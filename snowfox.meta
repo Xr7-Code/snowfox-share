@@ -1,0 +1,3 @@
+CMD_NAME="share"
+DESCRIPTION="Share a file in your local network via QR code"
+VERSION="1.0.0"
